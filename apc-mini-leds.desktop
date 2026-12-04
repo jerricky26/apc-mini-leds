@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=APC Mini LEDs
+Comment=Control RGB pads on an AKAI APC mini mk2
+Exec=/home/d26/Documents/apc-mini-leds/run.sh
+Path=/home/d26/Documents/apc-mini-leds
+Icon=preferences-desktop-theme
+Terminal=false
+Categories=AudioVideo;MIDI;
+StartupNotify=true
